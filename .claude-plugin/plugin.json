@@ -16,5 +16,6 @@
     "backlinks",
     "rank-tracking"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://seocloud.dev/privacy"
 }

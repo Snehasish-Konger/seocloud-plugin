@@ -42,6 +42,10 @@ Ask in plain words, for example "find quick wins for my site" or "run a keyword 
 
 Search Console, Analytics, autocomplete ideas, page and site audits, rank tracking from Search Console and saved keywords are free. Market data (keyword volumes, domain overview, keyword gap, backlinks, live SERPs) uses your plan's credits; the workflows check your balance first and ask before larger spends. Free accounts see only the free tools.
 
+## Privacy
+
+See the [SEOCloud privacy policy](https://seocloud.dev/privacy).
+
 ## License
 
 MIT
