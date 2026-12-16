@@ -1,0 +1,20 @@
+{
+  "name": "seocloud",
+  "version": "1.0.0",
+  "description": "SEO workflows on your own Search Console, Analytics and market data, through the SEOCloud connector",
+  "author": {
+    "name": "SEOCloud"
+  },
+  "homepage": "https://app.seocloud.dev",
+  "repository": "https://github.com/Snehasish-Konger/seocloud-plugin",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "search-console",
+    "google-analytics",
+    "keyword-research",
+    "backlinks",
+    "rank-tracking"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

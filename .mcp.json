@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seocloud": {
+      "type": "http",
+      "url": "https://app.seocloud.dev/api/mcp"
+    }
+  }
+}

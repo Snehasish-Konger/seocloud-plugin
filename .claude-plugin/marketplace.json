@@ -1,0 +1,7 @@
+{
+  "name": "seocloud",
+  "owner": { "name": "SEOCloud" },
+  "plugins": [
+    { "name": "seocloud", "source": "./", "description": "SEO workflows on your own Search Console, Analytics and market data, through the SEOCloud connector" }
+  ]
+}
