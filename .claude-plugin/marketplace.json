@@ -1,7 +1,7 @@
 {
   "name": "seocloud",
   "owner": {
-    "name": "SEOCloud"
+    "name": "SEOCloud.dev"
   },
   "description": "The SEOCloud plugin for Claude Code",
   "plugins": [
