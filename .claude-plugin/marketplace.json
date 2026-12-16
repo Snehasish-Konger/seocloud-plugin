@@ -6,7 +6,7 @@
   "description": "The SEOCloud plugin for Claude Code",
   "plugins": [
     {
-      "name": "seocloud",
+      "name": "seocloud-dev",
       "source": "./",
       "description": "SEO workflows on your own Search Console, Analytics and market data, through the SEOCloud connector"
     }

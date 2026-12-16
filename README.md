@@ -15,7 +15,7 @@ In Claude Code:
 
 ```
 /plugin marketplace add Snehasish-Konger/seocloud-plugin
-/plugin install seocloud@seocloud
+/plugin install seocloud-dev@seocloud
 ```
 
 ## Workflows
