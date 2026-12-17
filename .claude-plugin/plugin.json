@@ -1,6 +1,6 @@
 {
   "name": "seocloud-dev",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "SEO workflows on your own Search Console, Analytics and market data, through the SEOCloud connector",
   "author": {
     "name": "SEOCloud.dev"
@@ -17,7 +17,6 @@
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://seocloud.dev/privacy",
-  "displayName": "Seocloud Dev",
   "documentationUrl": "https://seocloud.dev/docs",
   "termsOfServiceUrl": "https://seocloud.dev/terms",
   "supportUrl": "https://seocloud.dev/contact"
