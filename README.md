@@ -36,13 +36,7 @@ In Claude Code:
 | `rank-tracking-setup` | Picks the keywords worth tracking and starts tracking them |
 | `weekly-report` | What changed this week and what to do next |
 
-Ask in plain words, for example:
-
-- "Find quick wins for my site"
-- "Run a keyword gap against example.com"
-- "Write a content brief for \"technical seo audit\""
-
-Docs: https://seocloud.dev/docs · Support: https://seocloud.dev/contact
+Ask in plain words, for example "find quick wins for my site" or "run a keyword gap against example.com".
 
 ## Free and paid tools
 
