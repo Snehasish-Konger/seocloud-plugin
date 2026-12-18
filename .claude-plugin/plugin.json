@@ -1,12 +1,11 @@
 {
   "name": "seocloud-dev",
-  "version": "1.0.0",
+  "version": "1.0.6",
   "description": "SEO workflows on your own Search Console, Analytics and market data, through the SEOCloud connector",
   "author": {
     "name": "SEOCloud.dev"
   },
   "homepage": "https://app.seocloud.dev",
-  "repository": "https://github.com/Snehasish-Konger/seocloud-plugin",
   "license": "MIT",
   "keywords": [
     "seo",
@@ -17,5 +16,8 @@
     "rank-tracking"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://seocloud.dev/privacy"
+  "privacyPolicyUrl": "https://seocloud.dev/privacy",
+  "documentationUrl": "https://seocloud.dev/docs",
+  "termsOfServiceUrl": "https://seocloud.dev/terms",
+  "supportUrl": "https://seocloud.dev/contact"
 }
