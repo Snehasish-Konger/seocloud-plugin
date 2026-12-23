@@ -7,9 +7,9 @@ description: "Run on-page and technical SEO checks across the site's key pages a
 
 All free.
 
-1. Start with `site_audit` (action `latest`; use `run` if there is none or it is over a week old). It covers every page in the sitemap and site-wide problems.
+1. Start with `site_audit` for the latest audit; use `site_audit_run` if there is none or it is over a week old. It covers every page in the sitemap and site-wide problems.
 2. Then `page_audit` the context's `key_pages` and the top 10 pages by clicks from `search_performance` with their main query as `keyword`, for keyword-level checks.
-3. `index_status` (action `stored`, or `check` if empty or older than a week) to find pages Google hasn't indexed; read each page's coverage state for the cause.
+3. `index_status` (or `index_status_check` if it is empty or older than a week) to find pages Google hasn't indexed; read each page's coverage state for the cause.
 4. Collect issues by severity: errors (noindex on important pages, missing titles, broken canonical, 4xx/5xx links), warnings (duplicate or long titles, missing meta, multiple H1s, missing alt text, no schema), notices.
 5. Group duplicates across pages so the user fixes patterns, not 40 lines.
 6. Output: top 10 fixes ranked by impact × effort, each with the affected pages and exactly what to change. After the user fixes pages, offer `submit_indexnow` for them (Bing and others) and tell them to request indexing in Google Search Console.
