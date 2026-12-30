@@ -18,6 +18,24 @@ In Claude Code:
 /plugin install seocloud-dev@seocloud
 ```
 
+## Use with any MCP client
+
+SEOCloud is a hosted MCP server, so any client that supports remote servers can use it without this plugin:
+
+- URL: `https://app.seocloud.dev/api/mcp`
+- Transport: Streamable HTTP
+- Auth: OAuth. Your client opens a SEOCloud sign-in the first time.
+
+Example config:
+
+```json
+{
+  "mcpServers": {
+    "seocloud": { "url": "https://app.seocloud.dev/api/mcp" }
+  }
+}
+```
+
 ## Workflows
 
 | Skill | What it does |
