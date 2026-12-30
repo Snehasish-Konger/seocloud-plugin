@@ -36,6 +36,18 @@ Example config:
 }
 ```
 
+### Cursor
+
+[Add SEOCloud to Cursor](https://cursor.com/install-mcp?name=seocloud&config=eyJ1cmwiOiJodHRwczovL2FwcC5zZW9jbG91ZC5kZXYvYXBpL21jcCJ9), then sign in when Cursor asks. This repo is also a Cursor plugin with the same workflows as skills.
+
+### Gemini CLI
+
+```
+gemini extensions install https://github.com/Snehasish-Konger/seocloud-plugin
+```
+
+Then sign in to SEOCloud when Gemini CLI asks.
+
 ## Workflows
 
 | Skill | What it does |
