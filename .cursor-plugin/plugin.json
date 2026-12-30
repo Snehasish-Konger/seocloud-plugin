@@ -1,5 +1,6 @@
 {
   "name": "seocloud",
+  "displayName": "SEOCloud",
   "version": "1.0.6",
   "description": "SEO workflows on your own Search Console, Analytics and market data, through the SEOCloud MCP server",
   "author": {
@@ -10,6 +11,8 @@
   "license": "MIT",
   "logo": ".claude-plugin/icon.png",
   "keywords": ["seo", "search-console", "google-analytics", "keyword-research", "backlinks", "rank-tracking", "site-audit"],
+  "category": "integrations",
+  "tags": ["seo", "mcp", "search-console", "keyword-research"],
   "skills": "./skills/",
   "mcpServers": "./mcp.json"
 }
