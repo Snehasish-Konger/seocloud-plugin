@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.seocloud/seocloud",
+  "title": "SEOCloud",
+  "description": "SEO research, rank tracking and site audits on your Search Console, Analytics and market data.",
+  "websiteUrl": "https://seocloud.dev",
+  "repository": {
+    "url": "https://github.com/Snehasish-Konger/seocloud-plugin",
+    "source": "github"
+  },
+  "version": "1.0.6",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.seocloud.dev/api/mcp"
+    }
+  ]
+}

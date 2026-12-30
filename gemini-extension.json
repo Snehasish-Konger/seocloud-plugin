@@ -1,0 +1,10 @@
+{
+  "name": "seocloud",
+  "version": "1.0.6",
+  "description": "SEO research, rank tracking and site audits on your Search Console, Analytics and market data, through SEOCloud.",
+  "mcpServers": {
+    "seocloud": {
+      "httpUrl": "https://app.seocloud.dev/api/mcp"
+    }
+  }
+}
